@@ -1,0 +1,69 @@
+/* General page styling */
+body {
+    background-color: #efeadc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    /* Default padding for desktop size */
+    padding: 100px;
+}
+
+/* Container for login form */
+.login-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    /* Fixed width for desktop */
+    width: 400px;
+    /* Centering the div on the page */
+    margin: auto;
+    border: 2px solid #ba782e;
+}
+
+/* Styling the inputs */
+.form-group input {
+    /* Fill most of the container width */
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ba782e;
+    border-radius: 5px;
+}
+
+/* Main submission button styling */
+button {
+    background-color: #f1792a;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+/* Visual effect */
+button:hover {
+    background-color: #5a95e1;
+}
+
+/* Default hidden state for validation error messages */
+#errorMsg {
+    color: red;
+    display: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    /* Reduces page padding to maximize space on smaller screens */
+    body {
+        padding: 40px;
+    }
+
+    /* Converts the fixed-width container into a fluid element */
+    .login-container {
+        /* Utilizes percentage-based width to fit mobile viewports */
+        width: 90%;
+        padding: 20px;
+    }
+}

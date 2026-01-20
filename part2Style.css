@@ -1,0 +1,51 @@
+/* General page settings */
+body {
+    background-color: #fdf1d7;
+    /* Defines the primary typeface, falling back to a generic sans-serif if Arial is unavailable */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    direction: rtl;
+}
+
+/* Container for the AI recommendations */
+#recommendations {
+    border: 1px solid #ba782e;
+    padding: 20px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Centered title styling */
+#recommendations h2 {
+    color: #ca8126;
+    text-align: center;
+    font-size: 1.8em;
+    border-bottom: 1px solid #fdf1d7;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+/* Unified styling to catch all item types including nested divs */
+#recommendations li,
+#recommendations div > div,
+.recommendation {
+    padding: 15px 0;
+    /* Separator line displayed between recommendations */
+    border-bottom: 1px solid #ba782e;
+}
+
+/* Remove the separator from the last item regardless of structure */
+#recommendations li:last-child,
+#recommendations div > div:last-child,
+.recommendation:last-child {
+    border-bottom: none;
+}
+
+/* Styling for text elements inside the items */
+#recommendations h3,
+#recommendations p {
+    margin: 5px 0;
+    color: #333;
+}
